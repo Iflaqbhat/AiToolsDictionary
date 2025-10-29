@@ -19,27 +19,37 @@ export default function AboutPage() {
 
           {/* Mission Section */}
           <div className="bg-white/6 rounded-2xl p-8 mb-8 border border-white/10">
-            <h2 className="text-3xl font-bold text-yellow-400 mb-4">Our Mission</h2>
+            <h2 className="text-3xl font-bold text-yellow-400 mb-4">
+              Our Mission
+            </h2>
             <p className="text-gray-300 text-lg leading-relaxed mb-4">
-              AI Tools Dictionary was created to solve a simple problem: there are thousands of AI tools out there, 
-              but finding the right one for your needs is overwhelming.
+              AI Tools Dictionary was created to solve a simple problem: there
+              are thousands of AI tools out there, but finding the right one for
+              your needs is overwhelming.
             </p>
             <p className="text-gray-300 text-lg leading-relaxed">
-              We curate, organize, and present the best AI tools in an easy-to-navigate format, helping you 
-              discover, compare, and choose the perfect AI solution for any task.
+              We curate, organize, and present the best AI tools in an
+              easy-to-navigate format, helping you discover, compare, and choose
+              the perfect AI solution for any task.
             </p>
           </div>
 
           {/* What We Do */}
           <div className="bg-white/6 rounded-2xl p-8 mb-8 border border-white/10">
-            <h2 className="text-3xl font-bold text-yellow-400 mb-6">What We Do</h2>
+            <h2 className="text-3xl font-bold text-yellow-400 mb-6">
+              What We Do
+            </h2>
             <div className="space-y-6">
               <div className="flex gap-4">
                 <div className="text-4xl">🔍</div>
                 <div>
-                  <h3 className="text-xl font-semibold text-white mb-2">Discover</h3>
+                  <h3 className="text-xl font-semibold text-white mb-2">
+                    Discover
+                  </h3>
                   <p className="text-gray-300">
-                    We continuously research and add new AI tools to our database, ensuring you have access to the latest innovations.
+                    We continuously research and add new AI tools to our
+                    database, ensuring you have access to the latest
+                    innovations.
                   </p>
                 </div>
               </div>
@@ -47,9 +57,12 @@ export default function AboutPage() {
               <div className="flex gap-4">
                 <div className="text-4xl">⚖️</div>
                 <div>
-                  <h3 className="text-xl font-semibold text-white mb-2">Compare</h3>
+                  <h3 className="text-xl font-semibold text-white mb-2">
+                    Compare
+                  </h3>
                   <p className="text-gray-300">
-                    Our detailed comparisons, ratings, and reviews help you make informed decisions about which tools to use.
+                    Our detailed comparisons, ratings, and reviews help you make
+                    informed decisions about which tools to use.
                   </p>
                 </div>
               </div>
@@ -57,9 +70,12 @@ export default function AboutPage() {
               <div className="flex gap-4">
                 <div className="text-4xl">🎯</div>
                 <div>
-                  <h3 className="text-xl font-semibold text-white mb-2">Organize</h3>
+                  <h3 className="text-xl font-semibold text-white mb-2">
+                    Organize
+                  </h3>
                   <p className="text-gray-300">
-                    Tools are categorized and tagged for easy filtering, so you can quickly find exactly what you need.
+                    Tools are categorized and tagged for easy filtering, so you
+                    can quickly find exactly what you need.
                   </p>
                 </div>
               </div>
@@ -67,9 +83,12 @@ export default function AboutPage() {
               <div className="flex gap-4">
                 <div className="text-4xl">🚀</div>
                 <div>
-                  <h3 className="text-xl font-semibold text-white mb-2">Stay Updated</h3>
+                  <h3 className="text-xl font-semibold text-white mb-2">
+                    Stay Updated
+                  </h3>
                   <p className="text-gray-300">
-                    The AI landscape changes fast. We keep our directory updated with the latest tools and trends.
+                    The AI landscape changes fast. We keep our directory updated
+                    with the latest tools and trends.
                   </p>
                 </div>
               </div>
@@ -78,28 +97,39 @@ export default function AboutPage() {
 
           {/* Values */}
           <div className="bg-white/6 rounded-2xl p-8 mb-8 border border-white/10">
-            <h2 className="text-3xl font-bold text-yellow-400 mb-6">Our Values</h2>
+            <h2 className="text-3xl font-bold text-yellow-400 mb-6">
+              Our Values
+            </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div>
-                <h3 className="text-xl font-semibold text-white mb-2">🎯 Quality Over Quantity</h3>
+                <h3 className="text-xl font-semibold text-white mb-2">
+                  🎯 Quality Over Quantity
+                </h3>
                 <p className="text-gray-300">
-                  We prioritize curating high-quality tools over listing everything.
+                  We prioritize curating high-quality tools over listing
+                  everything.
                 </p>
               </div>
               <div>
-                <h3 className="text-xl font-semibold text-white mb-2">🔒 Transparency</h3>
+                <h3 className="text-xl font-semibold text-white mb-2">
+                  🔒 Transparency
+                </h3>
                 <p className="text-gray-300">
                   Honest reviews and clear information, always.
                 </p>
               </div>
               <div>
-                <h3 className="text-xl font-semibold text-white mb-2">👥 Community-Driven</h3>
+                <h3 className="text-xl font-semibold text-white mb-2">
+                  👥 Community-Driven
+                </h3>
                 <p className="text-gray-300">
                   We listen to user feedback and continuously improve.
                 </p>
               </div>
               <div>
-                <h3 className="text-xl font-semibold text-white mb-2">⚡ Simplicity</h3>
+                <h3 className="text-xl font-semibold text-white mb-2">
+                  ⚡ Simplicity
+                </h3>
                 <p className="text-gray-300">
                   No clutter, no complexity—just the information you need.
                 </p>
@@ -109,11 +139,15 @@ export default function AboutPage() {
 
           {/* Team */}
           <div className="bg-white/6 rounded-2xl p-8 mb-8 border border-white/10">
-            <h2 className="text-3xl font-bold text-yellow-400 mb-4">Our Team</h2>
+            <h2 className="text-3xl font-bold text-yellow-400 mb-4">
+              Our Team
+            </h2>
             <p className="text-gray-300 text-lg leading-relaxed">
-              We're a passionate team of AI enthusiasts, developers, and researchers dedicated to making AI 
-              tools accessible to everyone. From beginners exploring AI for the first time to seasoned professionals 
-              looking for the latest innovations, we're here to help.
+              We&apos;re a passionate team of AI enthusiasts, developers, and
+              researchers dedicated to making AI tools accessible to everyone.
+              From beginners exploring AI for the first time to seasoned
+              professionals looking for the latest innovations, we&apos;re here
+              to help.
             </p>
           </div>
 

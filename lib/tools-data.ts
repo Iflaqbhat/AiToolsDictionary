@@ -5,6 +5,7 @@ export interface Tool {
   avatar: string;
   rating: number;
   category: string;
+  website?: string;
 }
 
 export const ALL_TOOLS: Tool[] = [
@@ -15,7 +16,8 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["NLP", "Chat", "Writing"],
     avatar: "🤖",
     rating: 4.9,
-    category: "nlp"
+    category: "nlp",
+    website: "https://chat.openai.com",
   },
   {
     name: "GPT-4",
@@ -23,7 +25,8 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["NLP", "Research", "Analysis"],
     avatar: "🧠",
     rating: 4.9,
-    category: "nlp"
+    category: "nlp",
+    website: "https://openai.com/gpt-4",
   },
   {
     name: "Claude",
@@ -31,7 +34,8 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "AI", "Assistant"],
     avatar: "💬",
     rating: 4.8,
-    category: "chatbots"
+    category: "nlp",
+    website: "https://claude.ai",
   },
   {
     name: "Gemini",
@@ -39,7 +43,8 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["NLP", "Multimodal", "AI"],
     avatar: "✨",
     rating: 4.7,
-    category: "nlp"
+    category: "nlp",
+    website: "https://gemini.google.com",
   },
   {
     name: "Perplexity AI",
@@ -47,7 +52,8 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Search", "Research", "NLP"],
     avatar: "🔍",
     rating: 4.6,
-    category: "nlp"
+    category: "nlp",
+    website: "https://perplexity.ai",
   },
   {
     name: "Jasper AI",
@@ -55,7 +61,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Writing", "Marketing", "Content"],
     avatar: "✍️",
     rating: 4.6,
-    category: "creative"
+    category: "creative",
   },
   {
     name: "Copy.ai",
@@ -63,7 +69,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Copywriting", "Marketing", "Content"],
     avatar: "📝",
     rating: 4.5,
-    category: "creative"
+    category: "creative",
   },
   {
     name: "Writesonic",
@@ -71,7 +77,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Writing", "Content", "Marketing"],
     avatar: "🖊️",
     rating: 4.5,
-    category: "creative"
+    category: "creative",
   },
   {
     name: "QuillBot",
@@ -79,7 +85,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Writing", "Grammar", "Paraphrasing"],
     avatar: "📖",
     rating: 4.4,
-    category: "nlp"
+    category: "nlp",
   },
   {
     name: "Grammarly",
@@ -87,7 +93,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Writing", "Grammar", "Editing"],
     avatar: "✅",
     rating: 4.7,
-    category: "nlp"
+    category: "nlp",
   },
   {
     name: "DeepL",
@@ -95,7 +101,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Translation", "Language", "NLP"],
     avatar: "🌐",
     rating: 4.8,
-    category: "nlp"
+    category: "nlp",
   },
   {
     name: "Otter.ai",
@@ -103,7 +109,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Transcription", "Meetings", "Notes"],
     avatar: "🦦",
     rating: 4.6,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "Notion AI",
@@ -111,7 +117,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Notes", "AI"],
     avatar: "📋",
     rating: 4.7,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "HuggingChat",
@@ -119,7 +125,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "Open Source", "AI"],
     avatar: "🤗",
     rating: 4.5,
-    category: "chatbots"
+    category: "chatbots",
   },
   {
     name: "You.com",
@@ -127,7 +133,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Search", "AI", "Chat"],
     avatar: "🔎",
     rating: 4.4,
-    category: "nlp"
+    category: "nlp",
   },
   {
     name: "Writerly",
@@ -135,7 +141,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Writing", "Team", "Enterprise"],
     avatar: "📄",
     rating: 4.5,
-    category: "creative"
+    category: "creative",
   },
   {
     name: "Wordtune",
@@ -143,7 +149,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Writing", "Rewriting", "Clarity"],
     avatar: "✏️",
     rating: 4.5,
-    category: "nlp"
+    category: "nlp",
   },
   {
     name: "Rytr",
@@ -151,7 +157,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Writing", "Content", "Email"],
     avatar: "📧",
     rating: 4.4,
-    category: "creative"
+    category: "creative",
   },
   {
     name: "Simplified",
@@ -159,7 +165,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Content", "Design", "Marketing"],
     avatar: "🎯",
     rating: 4.6,
-    category: "creative"
+    category: "creative",
   },
   {
     name: "ContentBot",
@@ -167,7 +173,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Content", "Automation", "Blogging"],
     avatar: "🤖",
     rating: 4.3,
-    category: "creative"
+    category: "creative",
   },
 
   // Image Generation (40 tools)
@@ -177,7 +183,8 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Image", "Art", "Design"],
     avatar: "🎨",
     rating: 4.8,
-    category: "image-generation"
+    category: "image-generation",
+    website: "https://www.midjourney.com",
   },
   {
     name: "DALL-E 3",
@@ -185,7 +192,8 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Image", "Creative", "AI Art"],
     avatar: "🖼️",
     rating: 4.7,
-    category: "image-generation"
+    category: "image-generation",
+    website: "https://openai.com/dall-e-3",
   },
   {
     name: "Stable Diffusion",
@@ -193,7 +201,8 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Image", "Open Source", "Art"],
     avatar: "🌟",
     rating: 4.6,
-    category: "image-generation"
+    category: "image-generation",
+    website: "https://stability.ai",
   },
   {
     name: "Leonardo.ai",
@@ -201,7 +210,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Image", "Gaming", "Art"],
     avatar: "🎮",
     rating: 4.7,
-    category: "image-generation"
+    category: "image-generation",
   },
   {
     name: "Playground AI",
@@ -209,7 +218,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Image", "Free", "Editing"],
     avatar: "🎪",
     rating: 4.5,
-    category: "image-generation"
+    category: "image-generation",
   },
   {
     name: "Canva AI",
@@ -217,7 +226,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Design", "Creative", "Graphics"],
     avatar: "🎨",
     rating: 4.7,
-    category: "creative"
+    category: "creative",
   },
   {
     name: "Adobe Firefly",
@@ -225,7 +234,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Image", "Adobe", "Creative"],
     avatar: "🔥",
     rating: 4.6,
-    category: "image-generation"
+    category: "image-generation",
   },
   {
     name: "Artbreeder",
@@ -233,7 +242,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Image", "Collaborative", "Art"],
     avatar: "🧬",
     rating: 4.4,
-    category: "image-generation"
+    category: "image-generation",
   },
   {
     name: "NightCafe",
@@ -241,7 +250,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Image", "Art", "Creative"],
     avatar: "☕",
     rating: 4.5,
-    category: "image-generation"
+    category: "image-generation",
   },
   {
     name: "Craiyon",
@@ -249,7 +258,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Image", "Free", "Simple"],
     avatar: "🖍️",
     rating: 4.2,
-    category: "image-generation"
+    category: "image-generation",
   },
   {
     name: "DreamStudio",
@@ -257,7 +266,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Image", "Advanced", "AI"],
     avatar: "💭",
     rating: 4.5,
-    category: "image-generation"
+    category: "image-generation",
   },
   {
     name: "Blue Willow",
@@ -265,7 +274,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Image", "Free", "Discord"],
     avatar: "🌸",
     rating: 4.3,
-    category: "image-generation"
+    category: "image-generation",
   },
   {
     name: "Photosonic",
@@ -273,7 +282,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Image", "Art", "Creative"],
     avatar: "📸",
     rating: 4.4,
-    category: "image-generation"
+    category: "image-generation",
   },
   {
     name: "Pixray",
@@ -281,7 +290,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Image", "API", "Customizable"],
     avatar: "🎭",
     rating: 4.3,
-    category: "image-generation"
+    category: "image-generation",
   },
   {
     name: "Fotor AI",
@@ -289,7 +298,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Image", "Photo", "Editing"],
     avatar: "📷",
     rating: 4.5,
-    category: "image-generation"
+    category: "image-generation",
   },
   {
     name: "Starryai",
@@ -297,7 +306,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Image", "Mobile", "Art"],
     avatar: "⭐",
     rating: 4.4,
-    category: "image-generation"
+    category: "image-generation",
   },
   {
     name: "Deep Dream Generator",
@@ -305,7 +314,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Image", "Neural", "Art"],
     avatar: "🌀",
     rating: 4.2,
-    category: "image-generation"
+    category: "image-generation",
   },
   {
     name: "Picsart AI",
@@ -313,7 +322,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Image", "Photo", "Editing"],
     avatar: "🎨",
     rating: 4.6,
-    category: "image-generation"
+    category: "image-generation",
   },
   {
     name: "Remove.bg",
@@ -321,7 +330,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Image", "Background", "Editing"],
     avatar: "🗑️",
     rating: 4.7,
-    category: "image-generation"
+    category: "image-generation",
   },
   {
     name: "Clipdrop",
@@ -329,7 +338,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Image", "Editing", "Tools"],
     avatar: "📎",
     rating: 4.5,
-    category: "image-generation"
+    category: "image-generation",
   },
 
   // Code Assistant (40 tools)
@@ -339,7 +348,8 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Code", "Programming", "Dev"],
     avatar: "💻",
     rating: 4.8,
-    category: "code-assistant"
+    category: "code-assistant",
+    website: "https://github.com/features/copilot",
   },
   {
     name: "Cursor",
@@ -347,7 +357,8 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Code", "Editor", "AI"],
     avatar: "⌨️",
     rating: 4.7,
-    category: "code-assistant"
+    category: "code-assistant",
+    website: "https://cursor.sh",
   },
   {
     name: "Tabnine",
@@ -355,7 +366,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Code", "IDE", "Autocomplete"],
     avatar: "🔤",
     rating: 4.5,
-    category: "code-assistant"
+    category: "code-assistant",
   },
   {
     name: "Codeium",
@@ -363,7 +374,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Code", "Free", "Completion"],
     avatar: "💡",
     rating: 4.6,
-    category: "code-assistant"
+    category: "code-assistant",
   },
   {
     name: "Amazon CodeWhisperer",
@@ -371,7 +382,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Code", "AWS", "AI"],
     avatar: "☁️",
     rating: 4.5,
-    category: "code-assistant"
+    category: "code-assistant",
   },
   {
     name: "Replit Ghostwriter",
@@ -379,7 +390,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Code", "IDE", "Collaboration"],
     avatar: "👻",
     rating: 4.6,
-    category: "code-assistant"
+    category: "code-assistant",
   },
   {
     name: "CodeT5",
@@ -387,7 +398,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Code", "Open Source", "Generation"],
     avatar: "🔧",
     rating: 4.4,
-    category: "code-assistant"
+    category: "code-assistant",
   },
   {
     name: "Sourcegraph Cody",
@@ -395,7 +406,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Code", "Search", "AI"],
     avatar: "🔍",
     rating: 4.5,
-    category: "code-assistant"
+    category: "code-assistant",
   },
   {
     name: "Mintlify",
@@ -403,7 +414,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Code", "Documentation", "Writing"],
     avatar: "📚",
     rating: 4.4,
-    category: "code-assistant"
+    category: "code-assistant",
   },
   {
     name: "CodeGPT",
@@ -411,7 +422,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Code", "VS Code", "GPT"],
     avatar: "🤖",
     rating: 4.3,
-    category: "code-assistant"
+    category: "code-assistant",
   },
   {
     name: "Mutable.ai",
@@ -419,7 +430,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Code", "Refactoring", "AI"],
     avatar: "🔄",
     rating: 4.5,
-    category: "code-assistant"
+    category: "code-assistant",
   },
   {
     name: "Figstack",
@@ -427,7 +438,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Code", "Explanation", "Translation"],
     avatar: "📖",
     rating: 4.3,
-    category: "code-assistant"
+    category: "code-assistant",
   },
   {
     name: "Bito AI",
@@ -435,7 +446,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Code", "IDE", "Assistant"],
     avatar: "🛠️",
     rating: 4.4,
-    category: "code-assistant"
+    category: "code-assistant",
   },
   {
     name: "AskCodi",
@@ -443,7 +454,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Code", "Multi-language", "Assistant"],
     avatar: "❓",
     rating: 4.3,
-    category: "code-assistant"
+    category: "code-assistant",
   },
   {
     name: "CodeSquire",
@@ -451,7 +462,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Code", "Data Science", "AI"],
     avatar: "📊",
     rating: 4.4,
-    category: "code-assistant"
+    category: "code-assistant",
   },
   {
     name: "Blackbox AI",
@@ -459,7 +470,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Code", "Search", "Autocomplete"],
     avatar: "⬛",
     rating: 4.3,
-    category: "code-assistant"
+    category: "code-assistant",
   },
   {
     name: "CodeWP",
@@ -467,7 +478,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Code", "WordPress", "Generator"],
     avatar: "📝",
     rating: 4.2,
-    category: "code-assistant"
+    category: "code-assistant",
   },
   {
     name: "Stenography",
@@ -475,7 +486,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Code", "Documentation", "Automatic"],
     avatar: "📝",
     rating: 4.3,
-    category: "code-assistant"
+    category: "code-assistant",
   },
   {
     name: "Duet AI",
@@ -483,7 +494,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Code", "Google", "Collaboration"],
     avatar: "🎭",
     rating: 4.5,
-    category: "code-assistant"
+    category: "code-assistant",
   },
   {
     name: "Codiga",
@@ -491,7 +502,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Code", "Review", "Analysis"],
     avatar: "🔍",
     rating: 4.4,
-    category: "code-assistant"
+    category: "code-assistant",
   },
 
   // Video Editing (30 tools)
@@ -501,7 +512,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Video", "Editing", "Creative"],
     avatar: "🎬",
     rating: 4.6,
-    category: "video-editing"
+    category: "video-editing",
   },
   {
     name: "Descript",
@@ -509,7 +520,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Video", "Audio", "Transcription"],
     avatar: "📹",
     rating: 4.7,
-    category: "video-editing"
+    category: "video-editing",
   },
   {
     name: "Synthesia",
@@ -517,7 +528,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Video", "Avatar", "Generation"],
     avatar: "👤",
     rating: 4.6,
-    category: "video-editing"
+    category: "video-editing",
   },
   {
     name: "Pictory",
@@ -525,7 +536,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Video", "Script", "Automation"],
     avatar: "🎥",
     rating: 4.5,
-    category: "video-editing"
+    category: "video-editing",
   },
   {
     name: "InVideo",
@@ -533,7 +544,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Video", "Creation", "Editing"],
     avatar: "📺",
     rating: 4.6,
-    category: "video-editing"
+    category: "video-editing",
   },
   {
     name: "Fliki",
@@ -541,7 +552,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Video", "Text-to-Video", "AI"],
     avatar: "🎞️",
     rating: 4.5,
-    category: "video-editing"
+    category: "video-editing",
   },
   {
     name: "Kapwing",
@@ -549,7 +560,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Video", "Online", "Editing"],
     avatar: "✂️",
     rating: 4.5,
-    category: "video-editing"
+    category: "video-editing",
   },
   {
     name: "Lumen5",
@@ -557,7 +568,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Video", "Content", "AI"],
     avatar: "🌟",
     rating: 4.4,
-    category: "video-editing"
+    category: "video-editing",
   },
   {
     name: "Veed.io",
@@ -565,7 +576,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Video", "Online", "Simple"],
     avatar: "🎬",
     rating: 4.6,
-    category: "video-editing"
+    category: "video-editing",
   },
   {
     name: "Elai.io",
@@ -573,7 +584,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Video", "Avatar", "Generator"],
     avatar: "🤖",
     rating: 4.5,
-    category: "video-editing"
+    category: "video-editing",
   },
   {
     name: "HeyGen",
@@ -581,7 +592,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Video", "Spokesperson", "AI"],
     avatar: "🗣️",
     rating: 4.6,
-    category: "video-editing"
+    category: "video-editing",
   },
   {
     name: "Opus Clip",
@@ -589,7 +600,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Video", "Clipping", "Short Form"],
     avatar: "✂️",
     rating: 4.5,
-    category: "video-editing"
+    category: "video-editing",
   },
   {
     name: "Vidyo.ai",
@@ -597,7 +608,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Video", "Short Form", "Automation"],
     avatar: "📱",
     rating: 4.4,
-    category: "video-editing"
+    category: "video-editing",
   },
   {
     name: "Shuffll",
@@ -605,7 +616,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Video", "Business", "Production"],
     avatar: "🎯",
     rating: 4.3,
-    category: "video-editing"
+    category: "video-editing",
   },
   {
     name: "Colossyan",
@@ -613,7 +624,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Video", "Synthetic", "Actors"],
     avatar: "🎭",
     rating: 4.4,
-    category: "video-editing"
+    category: "video-editing",
   },
   {
     name: "Deepbrain AI",
@@ -621,7 +632,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Video", "Avatar", "Realistic"],
     avatar: "🧠",
     rating: 4.5,
-    category: "video-editing"
+    category: "video-editing",
   },
   {
     name: "Rephrase.ai",
@@ -629,7 +640,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Video", "Text-to-Video", "Personalized"],
     avatar: "🎥",
     rating: 4.4,
-    category: "video-editing"
+    category: "video-editing",
   },
   {
     name: "Waymark",
@@ -637,7 +648,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Video", "Business", "Marketing"],
     avatar: "📍",
     rating: 4.3,
-    category: "video-editing"
+    category: "video-editing",
   },
   {
     name: "Peech",
@@ -645,7 +656,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Video", "Team", "Editing"],
     avatar: "🍑",
     rating: 4.4,
-    category: "video-editing"
+    category: "video-editing",
   },
   {
     name: "GliaCloud",
@@ -653,7 +664,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Video", "Articles", "Automation"],
     avatar: "☁️",
     rating: 4.2,
-    category: "video-editing"
+    category: "video-editing",
   },
 
   // Audio Processing (30 tools)
@@ -663,7 +674,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Audio", "Voice", "TTS"],
     avatar: "🎙️",
     rating: 4.8,
-    category: "audio-processing"
+    category: "audio-processing",
   },
   {
     name: "Murf AI",
@@ -671,7 +682,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Audio", "Voice", "Narration"],
     avatar: "🗣️",
     rating: 4.5,
-    category: "audio-processing"
+    category: "audio-processing",
   },
   {
     name: "Speechify",
@@ -679,7 +690,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Audio", "TTS", "Reading"],
     avatar: "📖",
     rating: 4.6,
-    category: "audio-processing"
+    category: "audio-processing",
   },
   {
     name: "Resemble AI",
@@ -687,7 +698,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Audio", "Voice Clone", "AI"],
     avatar: "🔊",
     rating: 4.5,
-    category: "audio-processing"
+    category: "audio-processing",
   },
   {
     name: "Play.ht",
@@ -695,7 +706,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Audio", "TTS", "AI"],
     avatar: "▶️",
     rating: 4.6,
-    category: "audio-processing"
+    category: "audio-processing",
   },
   {
     name: "Descript Overdub",
@@ -703,7 +714,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Audio", "Voice Clone", "Editing"],
     avatar: "🎤",
     rating: 4.7,
-    category: "audio-processing"
+    category: "audio-processing",
   },
   {
     name: "Listnr",
@@ -711,7 +722,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Audio", "Podcast", "Voice"],
     avatar: "🎧",
     rating: 4.4,
-    category: "audio-processing"
+    category: "audio-processing",
   },
   {
     name: "WellSaid Labs",
@@ -719,7 +730,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Audio", "Enterprise", "Voice"],
     avatar: "🏢",
     rating: 4.5,
-    category: "audio-processing"
+    category: "audio-processing",
   },
   {
     name: "Lovo AI",
@@ -727,7 +738,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Audio", "Voice", "TTS"],
     avatar: "❤️",
     rating: 4.4,
-    category: "audio-processing"
+    category: "audio-processing",
   },
   {
     name: "Podcastle",
@@ -735,7 +746,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Audio", "Podcast", "Recording"],
     avatar: "🏰",
     rating: 4.6,
-    category: "audio-processing"
+    category: "audio-processing",
   },
   {
     name: "Cleanvoice",
@@ -743,7 +754,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Audio", "Podcast", "Cleaning"],
     avatar: "🧹",
     rating: 4.5,
-    category: "audio-processing"
+    category: "audio-processing",
   },
   {
     name: "Adobe Podcast",
@@ -751,7 +762,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Audio", "Podcast", "Enhancement"],
     avatar: "🎙️",
     rating: 4.6,
-    category: "audio-processing"
+    category: "audio-processing",
   },
   {
     name: "Krisp",
@@ -759,7 +770,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Audio", "Noise Cancel", "Calls"],
     avatar: "🔇",
     rating: 4.7,
-    category: "audio-processing"
+    category: "audio-processing",
   },
   {
     name: "Aiva",
@@ -767,7 +778,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Audio", "Music", "Composition"],
     avatar: "🎵",
     rating: 4.4,
-    category: "audio-processing"
+    category: "audio-processing",
   },
   {
     name: "Soundraw",
@@ -775,7 +786,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Audio", "Music", "Generator"],
     avatar: "🎶",
     rating: 4.5,
-    category: "audio-processing"
+    category: "audio-processing",
   },
   {
     name: "Boomy",
@@ -783,7 +794,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Audio", "Music", "Monetization"],
     avatar: "💥",
     rating: 4.3,
-    category: "audio-processing"
+    category: "audio-processing",
   },
   {
     name: "Mubert",
@@ -791,7 +802,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Audio", "Music", "Streaming"],
     avatar: "🎼",
     rating: 4.4,
-    category: "audio-processing"
+    category: "audio-processing",
   },
   {
     name: "Voicemod",
@@ -799,7 +810,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Audio", "Voice", "Effects"],
     avatar: "🎭",
     rating: 4.5,
-    category: "audio-processing"
+    category: "audio-processing",
   },
   {
     name: "Altered",
@@ -807,7 +818,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Audio", "Voice Change", "Media"],
     avatar: "🎬",
     rating: 4.3,
-    category: "audio-processing"
+    category: "audio-processing",
   },
   {
     name: "Lalal.ai",
@@ -815,7 +826,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Audio", "Separation", "Cleaning"],
     avatar: "🎹",
     rating: 4.6,
-    category: "audio-processing"
+    category: "audio-processing",
   },
 
   // Data Analytics (30 tools)
@@ -825,7 +836,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Data", "Analytics", "BI"],
     avatar: "📊",
     rating: 4.6,
-    category: "data-analytics"
+    category: "data-analytics",
   },
   {
     name: "Julius AI",
@@ -833,7 +844,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Data", "Analysis", "Chat"],
     avatar: "💼",
     rating: 4.4,
-    category: "data-analytics"
+    category: "data-analytics",
   },
   {
     name: "DataRobot",
@@ -841,7 +852,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Data", "Predictive", "Enterprise"],
     avatar: "🤖",
     rating: 4.5,
-    category: "data-analytics"
+    category: "data-analytics",
   },
   {
     name: "MonkeyLearn",
@@ -849,7 +860,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Data", "Text", "No-Code"],
     avatar: "🐵",
     rating: 4.4,
-    category: "data-analytics"
+    category: "data-analytics",
   },
   {
     name: "H2O.ai",
@@ -857,7 +868,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Data", "ML", "Open Source"],
     avatar: "💧",
     rating: 4.5,
-    category: "data-analytics"
+    category: "data-analytics",
   },
   {
     name: "RapidMiner",
@@ -865,7 +876,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Data", "Science", "Analytics"],
     avatar: "⚡",
     rating: 4.4,
-    category: "data-analytics"
+    category: "data-analytics",
   },
   {
     name: "Alteryx",
@@ -873,7 +884,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Data", "Automation", "Analytics"],
     avatar: "🔧",
     rating: 4.5,
-    category: "data-analytics"
+    category: "data-analytics",
   },
   {
     name: "Polymer",
@@ -881,7 +892,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Data", "Visualization", "AI"],
     avatar: "🎨",
     rating: 4.3,
-    category: "data-analytics"
+    category: "data-analytics",
   },
   {
     name: "Columns.ai",
@@ -889,7 +900,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Data", "Visualization", "NLP"],
     avatar: "📈",
     rating: 4.2,
-    category: "data-analytics"
+    category: "data-analytics",
   },
   {
     name: "Coefficient",
@@ -897,7 +908,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Data", "Sheets", "Integration"],
     avatar: "📑",
     rating: 4.4,
-    category: "data-analytics"
+    category: "data-analytics",
   },
   {
     name: "Akkio",
@@ -905,7 +916,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Data", "No-Code", "Business"],
     avatar: "🎯",
     rating: 4.3,
-    category: "data-analytics"
+    category: "data-analytics",
   },
   {
     name: "Obviously AI",
@@ -913,7 +924,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Data", "Predictive", "No-Code"],
     avatar: "🔮",
     rating: 4.4,
-    category: "data-analytics"
+    category: "data-analytics",
   },
   {
     name: "Pecan AI",
@@ -921,7 +932,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Data", "Predictive", "Automated"],
     avatar: "🥜",
     rating: 4.3,
-    category: "data-analytics"
+    category: "data-analytics",
   },
   {
     name: "Grasp",
@@ -929,7 +940,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Data", "Feedback", "Insights"],
     avatar: "🤝",
     rating: 4.2,
-    category: "data-analytics"
+    category: "data-analytics",
   },
   {
     name: "Anodot",
@@ -937,7 +948,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Data", "Anomaly", "Forecasting"],
     avatar: "🔍",
     rating: 4.4,
-    category: "data-analytics"
+    category: "data-analytics",
   },
   {
     name: "Tellius",
@@ -945,7 +956,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Data", "Intelligence", "Decisions"],
     avatar: "💡",
     rating: 4.3,
-    category: "data-analytics"
+    category: "data-analytics",
   },
   {
     name: "ThoughtSpot",
@@ -953,7 +964,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Data", "BI", "Analytics"],
     avatar: "💭",
     rating: 4.5,
-    category: "data-analytics"
+    category: "data-analytics",
   },
   {
     name: "Qlik Sense",
@@ -961,7 +972,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Data", "Analytics", "AI"],
     avatar: "📊",
     rating: 4.4,
-    category: "data-analytics"
+    category: "data-analytics",
   },
   {
     name: "Sisense",
@@ -969,7 +980,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Data", "Embedded", "Analytics"],
     avatar: "🔗",
     rating: 4.3,
-    category: "data-analytics"
+    category: "data-analytics",
   },
   {
     name: "Dataiku",
@@ -977,7 +988,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Data", "Science", "Collaborative"],
     avatar: "🤝",
     rating: 4.5,
-    category: "data-analytics"
+    category: "data-analytics",
   },
 
   // Chatbots (20 tools)
@@ -987,7 +998,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "Customer", "Support"],
     avatar: "💬",
     rating: 4.6,
-    category: "chatbots"
+    category: "chatbots",
   },
   {
     name: "Drift",
@@ -995,7 +1006,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "Marketing", "Sales"],
     avatar: "🚀",
     rating: 4.5,
-    category: "chatbots"
+    category: "chatbots",
   },
   {
     name: "Tidio",
@@ -1003,7 +1014,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "Website", "Support"],
     avatar: "🤖",
     rating: 4.5,
-    category: "chatbots"
+    category: "chatbots",
   },
   {
     name: "ManyChat",
@@ -1011,7 +1022,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "Social", "Marketing"],
     avatar: "📱",
     rating: 4.4,
-    category: "chatbots"
+    category: "chatbots",
   },
   {
     name: "Chatfuel",
@@ -1019,7 +1030,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "No-Code", "Messenger"],
     avatar: "⚡",
     rating: 4.3,
-    category: "chatbots"
+    category: "chatbots",
   },
   {
     name: "Landbot",
@@ -1027,7 +1038,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "No-Code", "Website"],
     avatar: "🤖",
     rating: 4.5,
-    category: "chatbots"
+    category: "chatbots",
   },
   {
     name: "Botsonic",
@@ -1035,7 +1046,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "Custom", "Training"],
     avatar: "🔊",
     rating: 4.4,
-    category: "chatbots"
+    category: "chatbots",
   },
   {
     name: "ChatBase",
@@ -1043,7 +1054,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "Documents", "AI"],
     avatar: "📚",
     rating: 4.3,
-    category: "chatbots"
+    category: "chatbots",
   },
   {
     name: "CustomGPT",
@@ -1051,7 +1062,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "Custom", "GPT"],
     avatar: "🎯",
     rating: 4.4,
-    category: "chatbots"
+    category: "chatbots",
   },
   {
     name: "Voiceflow",
@@ -1059,7 +1070,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "Design", "Deploy"],
     avatar: "🎨",
     rating: 4.5,
-    category: "chatbots"
+    category: "chatbots",
   },
   {
     name: "Botpress",
@@ -1067,7 +1078,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "Open Source", "Platform"],
     avatar: "🔧",
     rating: 4.4,
-    category: "chatbots"
+    category: "chatbots",
   },
   {
     name: "Kommunicate",
@@ -1075,7 +1086,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "Support", "Automation"],
     avatar: "📞",
     rating: 4.3,
-    category: "chatbots"
+    category: "chatbots",
   },
   {
     name: "Aivo",
@@ -1083,7 +1094,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "Customer", "Experience"],
     avatar: "💼",
     rating: 4.4,
-    category: "chatbots"
+    category: "chatbots",
   },
   {
     name: "Ada",
@@ -1091,7 +1102,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "Customer", "Automation"],
     avatar: "🤖",
     rating: 4.5,
-    category: "chatbots"
+    category: "chatbots",
   },
   {
     name: "LivePerson",
@@ -1099,7 +1110,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "Engagement", "AI"],
     avatar: "👥",
     rating: 4.4,
-    category: "chatbots"
+    category: "chatbots",
   },
   {
     name: "Yellow.ai",
@@ -1107,7 +1118,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "Enterprise", "AI"],
     avatar: "💛",
     rating: 4.3,
-    category: "chatbots"
+    category: "chatbots",
   },
   {
     name: "Rasa",
@@ -1115,7 +1126,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "Open Source", "Framework"],
     avatar: "🔧",
     rating: 4.5,
-    category: "chatbots"
+    category: "chatbots",
   },
   {
     name: "Kore.ai",
@@ -1123,7 +1134,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "Enterprise", "Platform"],
     avatar: "🏢",
     rating: 4.4,
-    category: "chatbots"
+    category: "chatbots",
   },
   {
     name: "Zendesk AI",
@@ -1131,7 +1142,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "Support", "AI"],
     avatar: "💬",
     rating: 4.5,
-    category: "chatbots"
+    category: "chatbots",
   },
   {
     name: "Freshchat",
@@ -1139,7 +1150,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Chat", "Sales", "Support"],
     avatar: "🌱",
     rating: 4.4,
-    category: "chatbots"
+    category: "chatbots",
   },
 
   // Productivity (20 tools)
@@ -1149,7 +1160,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Calendar", "Automation"],
     avatar: "📅",
     rating: 4.6,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "Mem",
@@ -1157,7 +1168,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Notes", "AI"],
     avatar: "🧠",
     rating: 4.5,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "Reclaim.ai",
@@ -1165,7 +1176,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Calendar", "Time"],
     avatar: "⏰",
     rating: 4.6,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "Superhuman",
@@ -1173,7 +1184,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Email", "Speed"],
     avatar: "⚡",
     rating: 4.7,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "Clockwise",
@@ -1181,7 +1192,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Scheduling", "Time"],
     avatar: "🕐",
     rating: 4.5,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "Magical",
@@ -1189,7 +1200,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Automation", "Tasks"],
     avatar: "✨",
     rating: 4.6,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "BeeDone",
@@ -1197,7 +1208,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Tasks", "Management"],
     avatar: "🐝",
     rating: 4.3,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "Taskade",
@@ -1205,7 +1216,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Team", "Collaboration"],
     avatar: "✅",
     rating: 4.5,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "Xembly",
@@ -1213,7 +1224,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Assistant", "Scheduling"],
     avatar: "🤵",
     rating: 4.4,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "Trevor AI",
@@ -1221,7 +1232,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Scheduling", "Focus"],
     avatar: "🎯",
     rating: 4.3,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "Glasp",
@@ -1229,7 +1240,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Reading", "Highlights"],
     avatar: "📑",
     rating: 4.4,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "Compose AI",
@@ -1237,7 +1248,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Writing", "Autocomplete"],
     avatar: "⌨️",
     rating: 4.5,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "Elephas",
@@ -1245,7 +1256,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Writing", "Mac"],
     avatar: "🐘",
     rating: 4.4,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "Raycast",
@@ -1253,7 +1264,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Mac", "Commands"],
     avatar: "🚀",
     rating: 4.7,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "Tactiq",
@@ -1261,7 +1272,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Meetings", "Notes"],
     avatar: "📝",
     rating: 4.5,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "Fireflies.ai",
@@ -1269,7 +1280,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Meetings", "AI"],
     avatar: "🔥",
     rating: 4.6,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "Grain",
@@ -1277,7 +1288,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Meetings", "Recording"],
     avatar: "🌾",
     rating: 4.5,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "Fathom",
@@ -1285,7 +1296,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Meetings", "Free"],
     avatar: "🎤",
     rating: 4.6,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "Sembly AI",
@@ -1293,7 +1304,7 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Meetings", "Insights"],
     avatar: "🤖",
     rating: 4.4,
-    category: "productivity"
+    category: "productivity",
   },
   {
     name: "Airgram",
@@ -1301,6 +1312,6 @@ export const ALL_TOOLS: Tool[] = [
     tags: ["Productivity", "Meetings", "Team"],
     avatar: "✈️",
     rating: 4.3,
-    category: "productivity"
-  }
+    category: "productivity",
+  },
 ];

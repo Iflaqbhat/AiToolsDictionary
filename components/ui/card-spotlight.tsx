@@ -3,13 +3,18 @@
 import React from "react";
 
 type CardSpotlightProps = {
-  children: React.ReactNode;
+  children?: React.ReactNode;
   radius?: number;
   color?: string;
   className?: string;
 };
 
-export function CardSpotlight({ children, radius = 240, color = "rgba(255,255,255,0.08)", className = "" }: CardSpotlightProps) {
+export function CardSpotlight({
+  children,
+  radius = 240,
+  color = "rgba(255,255,255,0.08)",
+  className = "",
+}: CardSpotlightProps) {
   const ref = React.useRef<HTMLDivElement | null>(null);
 
   React.useEffect(() => {
@@ -51,7 +56,11 @@ export function CardSpotlight({ children, radius = 240, color = "rgba(255,255,25
   };
 
   return (
-    <div ref={ref} className={`relative overflow-hidden ${className}`} style={{ borderRadius: 12 }}>
+    <div
+      ref={ref}
+      className={`relative overflow-hidden ${className}`}
+      style={{ borderRadius: 12 }}
+    >
       {children}
       <div style={overlayStyle} aria-hidden />
     </div>

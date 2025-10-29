@@ -2,7 +2,9 @@
 
 import React from "react";
 
-export const CardContainer: React.FC<React.PropsWithChildren<{ className?: string }>> = ({ children, className = "" }) => {
+export const CardContainer: React.FC<
+  React.PropsWithChildren<{ className?: string }>
+> = ({ children, className = "" }) => {
   const ref = React.useRef<HTMLDivElement | null>(null);
 
   React.useEffect(() => {
@@ -38,13 +40,19 @@ export const CardContainer: React.FC<React.PropsWithChildren<{ className?: strin
   }, []);
 
   return (
-    <div ref={ref} style={{ perspective: 1200 }} className={`-webkit-perspective-1200 ${className}`}>
+    <div
+      ref={ref}
+      style={{ perspective: 1200 }}
+      className={`-webkit-perspective-1200 ${className}`}
+    >
       {children}
     </div>
   );
 };
 
-export const CardBody: React.FC<React.PropsWithChildren<{ className?: string }>> = ({ children, className = "" }) => {
+export const CardBody: React.FC<
+  React.PropsWithChildren<{ className?: string }>
+> = ({ children, className = "" }) => {
   // Use CSS vars --rx and --ry set on the container to rotate the card in 3D
   return (
     <div
@@ -61,7 +69,13 @@ export const CardBody: React.FC<React.PropsWithChildren<{ className?: string }>>
   );
 };
 
-export const CardItem: React.FC<React.PropsWithChildren<{ as?: React.ElementType; translateZ?: number; className?: string }>> = ({ as: Comp = 'div', translateZ = 0, children, className = '' }) => {
+export const CardItem: React.FC<
+  React.PropsWithChildren<{
+    as?: React.ElementType;
+    translateZ?: number;
+    className?: string;
+  }>
+> = ({ as: Comp = "div", translateZ = 0, children, className = "" }) => {
   const style: React.CSSProperties = {
     transform: translateZ ? `translateZ(${translateZ}px)` : undefined,
     transformStyle: "preserve-3d",
