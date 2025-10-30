@@ -10,54 +10,12 @@ import PricingSection from "@/components/pricing-section";
 import Testimonials from "@/components/testimonials";
 import CTASection from "@/components/cta-section";
 import { CardContainer, CardBody, CardItem } from "@/components/ui/3d-card";
-
-const TOOL_DATA = [
-  {
-    name: "ScribeAI",
-    desc: "Automatic meeting summarization",
-    tags: ["Speech", "Summarization"],
-    avatar: "🎤",
-    rating: 4.7,
-  },
-  {
-    name: "ImageForge",
-    desc: "High-fidelity image generation",
-    tags: ["Images", "Diffusion"],
-    avatar: "🎨",
-    rating: 4.9,
-  },
-  {
-    name: "Embedly",
-    desc: "Fast vector embeddings",
-    tags: ["Embeddings", "Search"],
-    avatar: "🔍",
-    rating: 4.6,
-  },
-  {
-    name: "CodeWhisper",
-    desc: "AI-assisted code completion",
-    tags: ["Code", "Assist"],
-    avatar: "💻",
-    rating: 4.8,
-  },
-  {
-    name: "ChatGenius",
-    desc: "Advanced conversational AI assistant",
-    tags: ["Chat", "NLP"],
-    avatar: "💬",
-    rating: 4.9,
-  },
-  {
-    name: "VideoMagic",
-    desc: "AI-powered video editing and generation",
-    tags: ["Video", "Creative"],
-    avatar: "🎬",
-    rating: 4.7,
-  },
-];
+import { ALL_TOOLS } from "@/lib/tools-data";
 
 export default function HomePage() {
-  const topTools = TOOL_DATA;
+  // Get top 6 featured tools from different categories
+  const topTools = ALL_TOOLS.slice(0, 6);
+  
   return (
     <>
       <ResizableNavbar />
